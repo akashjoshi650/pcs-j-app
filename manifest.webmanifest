@@ -1,0 +1,36 @@
+{
+  "name": "UP PCS J, Station by Station",
+  "short_name": "PCS J",
+  "description": "Study notes for the UP PCS J (Civil Judge Junior Division) exam: syllabus map, Law of Evidence, mock test and previous papers.",
+  "id": "/pcs-j-app/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0e1116",
+  "categories": [
+    "education"
+  ],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

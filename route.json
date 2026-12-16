@@ -1,0 +1,164 @@
+{
+ "parts": [
+  {
+   "name": "Start here",
+   "color": "blue"
+  },
+  {
+   "name": "Law of Evidence",
+   "color": "green"
+  },
+  {
+   "name": "Practice",
+   "color": "amber"
+  },
+  {
+   "name": "Coming next: law",
+   "color": "red"
+  },
+  {
+   "name": "Coming next: GK and language",
+   "color": "purple"
+  }
+ ],
+ "stations": [
+  {
+   "id": "start-here",
+   "title": "The UP PCS J Exam",
+   "short": "The exam",
+   "part": 0
+  },
+  {
+   "id": "syllabus",
+   "title": "The Full Syllabus Map",
+   "short": "Syllabus",
+   "part": 0
+  },
+  {
+   "id": "ev-basics",
+   "title": "Evidence 1: Structure and Definitions",
+   "short": "Basics",
+   "part": 1
+  },
+  {
+   "id": "ev-relevancy",
+   "title": "Evidence 2: Relevancy of Facts",
+   "short": "Relevancy",
+   "part": 1
+  },
+  {
+   "id": "ev-confessions",
+   "title": "Evidence 3: Admissions and Confessions",
+   "short": "Confessions",
+   "part": 1
+  },
+  {
+   "id": "ev-statements",
+   "title": "Evidence 4: Dying Declarations, Judgments, Opinions",
+   "short": "Opinions",
+   "part": 1
+  },
+  {
+   "id": "ev-proof",
+   "title": "Evidence 5: Oral, Documentary and Electronic Proof",
+   "short": "Proof",
+   "part": 1
+  },
+  {
+   "id": "ev-burden",
+   "title": "Evidence 6: Burden, Presumptions, Estoppel",
+   "short": "Burden",
+   "part": 1
+  },
+  {
+   "id": "ev-witnesses",
+   "title": "Evidence 7: Witnesses and Examination",
+   "short": "Witnesses",
+   "part": 1
+  },
+  {
+   "id": "mock-test",
+   "title": "Mock Test: Law of Evidence",
+   "short": "Mock test",
+   "part": 2
+  },
+  {
+   "id": "pyq",
+   "title": "Previous Year Papers",
+   "short": "PYQ papers",
+   "part": 2
+  },
+  {
+   "id": "constitution",
+   "title": "Constitutional Law",
+   "short": "Constitution",
+   "part": 3
+  },
+  {
+   "id": "bns",
+   "title": "Bharatiya Nyaya Sanhita and IPC",
+   "short": "BNS / IPC",
+   "part": 3
+  },
+  {
+   "id": "bnss",
+   "title": "BNSS and CrPC",
+   "short": "BNSS / CrPC",
+   "part": 3
+  },
+  {
+   "id": "cpc",
+   "title": "Civil Procedure Code",
+   "short": "CPC",
+   "part": 3
+  },
+  {
+   "id": "contract",
+   "title": "Contract and Partnership",
+   "short": "Contract",
+   "part": 3
+  },
+  {
+   "id": "property",
+   "title": "Transfer of Property and Equity",
+   "short": "Property",
+   "part": 3
+  },
+  {
+   "id": "personal",
+   "title": "Hindu and Mohammedan Law",
+   "short": "Personal law",
+   "part": 3
+  },
+  {
+   "id": "juris",
+   "title": "Jurisprudence and International Organisations",
+   "short": "Jurisprudence",
+   "part": 3
+  },
+  {
+   "id": "local",
+   "title": "UP Revenue and Local Laws",
+   "short": "UP laws",
+   "part": 3
+  },
+  {
+   "id": "gk",
+   "title": "General Knowledge",
+   "short": "GK",
+   "part": 4
+  },
+  {
+   "id": "english",
+   "title": "English",
+   "short": "English",
+   "part": 4
+  },
+  {
+   "id": "hindi",
+   "title": "Hindi",
+   "short": "Hindi",
+   "part": 4
+  }
+ ]
+}
