@@ -1,8 +1,15 @@
 // Service worker: caches the whole guide so it works offline.
-const CACHE = "pcsj-stations-f97af6e3c4";
+const CACHE = "pcsj-stations-85a5653021";
 const FILES = [
   "./",
   "app.js",
+  "chapters/ca-economy.html",
+  "chapters/ca-law.html",
+  "chapters/ca-people.html",
+  "chapters/ca-polity.html",
+  "chapters/ca-science.html",
+  "chapters/ca-up.html",
+  "chapters/ca-world.html",
   "chapters/ev-basics.html",
   "chapters/ev-burden.html",
   "chapters/ev-confessions.html",

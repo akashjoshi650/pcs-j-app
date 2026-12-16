@@ -23,6 +23,10 @@
   {
    "name": "Coming next: GK and language",
    "color": "purple"
+  },
+  {
+   "name": "Current affairs 2026",
+   "color": "blue"
   }
  ],
  "stations": [
@@ -211,6 +215,48 @@
    "title": "Hindi",
    "short": "Hindi",
    "part": 5
+  },
+  {
+   "id": "ca-polity",
+   "title": "Current Affairs: Polity and Elections",
+   "short": "Polity",
+   "part": 6
+  },
+  {
+   "id": "ca-law",
+   "title": "Current Affairs: Courts and Laws",
+   "short": "Courts & laws",
+   "part": 6
+  },
+  {
+   "id": "ca-economy",
+   "title": "Current Affairs: Economy",
+   "short": "Economy",
+   "part": 6
+  },
+  {
+   "id": "ca-world",
+   "title": "Current Affairs: International",
+   "short": "World",
+   "part": 6
+  },
+  {
+   "id": "ca-science",
+   "title": "Current Affairs: Science and Environment",
+   "short": "Science",
+   "part": 6
+  },
+  {
+   "id": "ca-people",
+   "title": "Current Affairs: Awards, Appointments and Sports",
+   "short": "Awards & sports",
+   "part": 6
+  },
+  {
+   "id": "ca-up",
+   "title": "Current Affairs: Uttar Pradesh",
+   "short": "Uttar Pradesh",
+   "part": 6
   }
  ]
 }
