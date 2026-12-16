@@ -9,8 +9,12 @@
    "color": "green"
   },
   {
-   "name": "Practice",
+   "name": "Question papers by us",
    "color": "amber"
+  },
+  {
+   "name": "Previous year papers",
+   "color": "purple"
   },
   {
    "name": "Coming next: law",
@@ -78,87 +82,135 @@
   },
   {
    "id": "mock-test",
-   "title": "Mock Test: Law of Evidence",
-   "short": "Mock test",
+   "title": "Paper 1: Law of Evidence",
+   "short": "Evidence",
    "part": 2
   },
   {
-   "id": "pyq",
-   "title": "Previous Year Papers",
-   "short": "PYQ papers",
+   "id": "paper-constitution",
+   "title": "Paper 2: Constitution",
+   "short": "Constitution Qs",
    "part": 2
+  },
+  {
+   "id": "paper-penal",
+   "title": "Paper 3: BNS and IPC",
+   "short": "BNS / IPC Qs",
+   "part": 2
+  },
+  {
+   "id": "paper-civil",
+   "title": "Paper 4: Contract, Property and CPC",
+   "short": "Civil law Qs",
+   "part": 2
+  },
+  {
+   "id": "pyq-2022",
+   "title": "PCS J 2022 Prelims",
+   "short": "2022",
+   "part": 3
+  },
+  {
+   "id": "pyq-2018",
+   "title": "PCS J 2018 Prelims",
+   "short": "2018",
+   "part": 3
+  },
+  {
+   "id": "pyq-2016",
+   "title": "PCS J 2016 Prelims",
+   "short": "2016",
+   "part": 3
+  },
+  {
+   "id": "pyq-2015",
+   "title": "PCS J 2015 Prelims",
+   "short": "2015",
+   "part": 3
+  },
+  {
+   "id": "pyq-2013",
+   "title": "PCS J 2013 Prelims",
+   "short": "2013",
+   "part": 3
+  },
+  {
+   "id": "pyq-2012",
+   "title": "PCS J 2012 Prelims",
+   "short": "2012",
+   "part": 3
   },
   {
    "id": "constitution",
    "title": "Constitutional Law",
    "short": "Constitution",
-   "part": 3
+   "part": 4
   },
   {
    "id": "bns",
    "title": "Bharatiya Nyaya Sanhita and IPC",
    "short": "BNS / IPC",
-   "part": 3
+   "part": 4
   },
   {
    "id": "bnss",
    "title": "BNSS and CrPC",
    "short": "BNSS / CrPC",
-   "part": 3
+   "part": 4
   },
   {
    "id": "cpc",
    "title": "Civil Procedure Code",
    "short": "CPC",
-   "part": 3
+   "part": 4
   },
   {
    "id": "contract",
    "title": "Contract and Partnership",
    "short": "Contract",
-   "part": 3
+   "part": 4
   },
   {
    "id": "property",
    "title": "Transfer of Property and Equity",
    "short": "Property",
-   "part": 3
+   "part": 4
   },
   {
    "id": "personal",
    "title": "Hindu and Mohammedan Law",
    "short": "Personal law",
-   "part": 3
+   "part": 4
   },
   {
    "id": "juris",
    "title": "Jurisprudence and International Organisations",
    "short": "Jurisprudence",
-   "part": 3
+   "part": 4
   },
   {
    "id": "local",
    "title": "UP Revenue and Local Laws",
    "short": "UP laws",
-   "part": 3
+   "part": 4
   },
   {
    "id": "gk",
    "title": "General Knowledge",
    "short": "GK",
-   "part": 4
+   "part": 5
   },
   {
    "id": "english",
    "title": "English",
    "short": "English",
-   "part": 4
+   "part": 5
   },
   {
    "id": "hindi",
    "title": "Hindi",
    "short": "Hindi",
-   "part": 4
+   "part": 5
   }
  ]
 }

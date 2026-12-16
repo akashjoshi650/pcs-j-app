@@ -1,5 +1,5 @@
 // Service worker: caches the whole guide so it works offline.
-const CACHE = "pcsj-stations-e9a3300921";
+const CACHE = "pcsj-stations-f97af6e3c4";
 const FILES = [
   "./",
   "app.js",
@@ -11,7 +11,15 @@ const FILES = [
   "chapters/ev-statements.html",
   "chapters/ev-witnesses.html",
   "chapters/mock-test.html",
-  "chapters/pyq.html",
+  "chapters/paper-civil.html",
+  "chapters/paper-constitution.html",
+  "chapters/paper-penal.html",
+  "chapters/pyq-2012.html",
+  "chapters/pyq-2013.html",
+  "chapters/pyq-2015.html",
+  "chapters/pyq-2016.html",
+  "chapters/pyq-2018.html",
+  "chapters/pyq-2022.html",
   "chapters/start-here.html",
   "chapters/syllabus.html",
   "code.css",

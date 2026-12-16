@@ -4,7 +4,7 @@ Study notes for the UP Civil Judge (Junior Division) exam, as an installable off
 
 **Live app (once Pages is on):** https://akashjoshi650.github.io/pcs-j-app/
 
-Open: the exam guide, syllabus map, Law of Evidence (7 stations), a 30-question mock test and links to previous papers.
+Sections: **Learn** (exam guide, syllabus, Law of Evidence), **Question papers** (our own 150 questions) and **Previous years** (answer sheets for 2012, 2013, 2015, 2016, 2018 and 2022).
 
 ## Run
 Double-click `index.html`, or serve it to install it: `python -m http.server 5193`.

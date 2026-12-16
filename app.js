@@ -23,6 +23,9 @@ const color = (c) => LINE_HEX[M.parts[c.part].color];
 const byId = (id) => M.chapters.find((c) => c.id === id);
 const ready = () => M.chapters.filter((c) => !c.soon);
 
+const TABS = [["Learn", [0, 1, 4, 5]], ["Question papers", [2]], ["Previous years", [3]]];
+let tab = 0;
+
 /* ---------- home ---------- */
 function home() {
   document.title = "UP PCS J, Station by Station";
@@ -47,7 +50,7 @@ function home() {
         <small>${esc(c.learn[0] || "")}</small>
         <span class="meta" style="grid-column:2">${c.mins} min read${c.demos ? ` · ${c.demos} live demo${c.demos > 1 ? "s" : ""}` : ""}${c.quiz ? ` · ${c.quiz}-question quiz` : ""}${done.has(c.id) ? " · done" : ""}</span>
       </a>`).join("");
-    return `<section class="linecol"><h2><i style="background:${LINE_HEX[p.color]}"></i>${esc(p.name)}</h2>${items}</section>`;
+    return `<section class="linecol" data-part="${pi}"><h2><i style="background:${LINE_HEX[p.color]}"></i>${esc(p.name)}</h2>${items}</section>`;
   }).join("");
 
   app.innerHTML = `
@@ -55,7 +58,7 @@ function home() {
       <div class="home-head">
         <div>
           <h1>UP PCS J, Station by Station</h1>
-          <p>Notes for the UP Civil Judge (Junior Division) exam. ${written} of ${total} stations are open: the exam guide, the Law of Evidence, a mock test and previous papers. Other subjects open one by one.</p>
+          <p>Notes and practice for the UP Civil Judge (Junior Division) exam: learn the subjects, solve our question papers, and attempt six previous Prelims papers.</p>
         </div>
         <div class="progress">
           <div><div class="meter" aria-hidden="true"><i style="width:${(n / total) * 100}%"></i></div>
@@ -68,9 +71,19 @@ function home() {
         <div class="map" id="map" role="group" aria-label="Course map"></div>
       </div>
     </section>
-    <section class="band" style="padding-top:8px"><div class="lines">${lines}</div></section>
+    <section class="band" style="padding-top:8px"><div class="tabs" role="group" aria-label="Sections">${TABS.map((t, i) => `<button type="button" class="btn ${i === tab ? "" : "ghost"}" data-tab="${i}" aria-pressed="${i === tab}">${t[0]}</button>`).join("")}</div><div class="lines">${lines}</div></section>
     <footer class="band" style="padding-top:0"><div class="foot">Self-study notes, not official material. Confirm dates on uppsc.up.nic.in and wording in the bare Act. Exam details checked on 16 December 2026. Progress is saved in this browser only.</div></footer>`;
 
+  const showTab = () => {
+    app.querySelectorAll(".linecol").forEach((x) => (x.hidden = !TABS[tab][1].includes(Number(x.dataset.part))));
+    app.querySelectorAll("[data-tab]").forEach((b) => {
+      const on = Number(b.dataset.tab) === tab;
+      b.classList.toggle("ghost", !on);
+      b.setAttribute("aria-pressed", on);
+    });
+  };
+  app.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => { tab = Number(b.dataset.tab); showTab(); }));
+  showTab();
   const mapEl = document.getElementById("map");
   const draw = () => drawMap(mapEl, done, next.id);
   if (mapObserver) mapObserver.disconnect();

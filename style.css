@@ -367,3 +367,6 @@ pre.json{margin:0;background:var(--code);color:#e6edf3;border-radius:10px;paddin
 .cachebar{display:flex;height:44px;border-radius:10px;overflow:hidden;font-size:13px;font-weight:700}
 .cachebar div{display:grid;place-items:center;color:#121418;padding:0 6px;text-align:center;line-height:1.15;border-right:2px solid var(--bg)}
 .hit{background:#8fdfb6}.missb{background:#ffb3af}
+
+.tabs{max-width:1240px;margin:0 auto 18px;display:flex;flex-wrap:wrap;gap:10px}
+.linecol[hidden]{display:none}
