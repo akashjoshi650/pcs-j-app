@@ -17,14 +17,6 @@
    "color": "purple"
   },
   {
-   "name": "Coming next: law",
-   "color": "red"
-  },
-  {
-   "name": "Coming next: GK and language",
-   "color": "purple"
-  },
-  {
    "name": "Current affairs 2026",
    "color": "blue"
   }
@@ -145,118 +137,46 @@
    "part": 3
   },
   {
-   "id": "constitution",
-   "title": "Constitutional Law",
-   "short": "Constitution",
-   "part": 4
-  },
-  {
-   "id": "bns",
-   "title": "Bharatiya Nyaya Sanhita and IPC",
-   "short": "BNS / IPC",
-   "part": 4
-  },
-  {
-   "id": "bnss",
-   "title": "BNSS and CrPC",
-   "short": "BNSS / CrPC",
-   "part": 4
-  },
-  {
-   "id": "cpc",
-   "title": "Civil Procedure Code",
-   "short": "CPC",
-   "part": 4
-  },
-  {
-   "id": "contract",
-   "title": "Contract and Partnership",
-   "short": "Contract",
-   "part": 4
-  },
-  {
-   "id": "property",
-   "title": "Transfer of Property and Equity",
-   "short": "Property",
-   "part": 4
-  },
-  {
-   "id": "personal",
-   "title": "Hindu and Mohammedan Law",
-   "short": "Personal law",
-   "part": 4
-  },
-  {
-   "id": "juris",
-   "title": "Jurisprudence and International Organisations",
-   "short": "Jurisprudence",
-   "part": 4
-  },
-  {
-   "id": "local",
-   "title": "UP Revenue and Local Laws",
-   "short": "UP laws",
-   "part": 4
-  },
-  {
-   "id": "gk",
-   "title": "General Knowledge",
-   "short": "GK",
-   "part": 5
-  },
-  {
-   "id": "english",
-   "title": "English",
-   "short": "English",
-   "part": 5
-  },
-  {
-   "id": "hindi",
-   "title": "Hindi",
-   "short": "Hindi",
-   "part": 5
-  },
-  {
    "id": "ca-polity",
    "title": "Current Affairs: Polity and Elections",
    "short": "Polity",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-law",
    "title": "Current Affairs: Courts and Laws",
    "short": "Courts & laws",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-economy",
    "title": "Current Affairs: Economy",
    "short": "Economy",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-world",
    "title": "Current Affairs: International",
    "short": "World",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-science",
    "title": "Current Affairs: Science and Environment",
    "short": "Science",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-people",
    "title": "Current Affairs: Awards, Appointments and Sports",
    "short": "Awards & sports",
-   "part": 6
+   "part": 4
   },
   {
    "id": "ca-up",
    "title": "Current Affairs: Uttar Pradesh",
    "short": "Uttar Pradesh",
-   "part": 6
+   "part": 4
   }
  ]
 }

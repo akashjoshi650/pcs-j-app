@@ -23,7 +23,7 @@ const color = (c) => LINE_HEX[M.parts[c.part].color];
 const byId = (id) => M.chapters.find((c) => c.id === id);
 const ready = () => M.chapters.filter((c) => !c.soon);
 
-const TABS = [["Learn", [0, 1, 4, 5]], ["Question papers", [2]], ["Previous years", [3]], ["Current affairs", [6]]];
+const TABS = [["Learn", [0, 1]], ["Question papers", [2]], ["Previous years", [3]], ["Current affairs", [4]]];
 let tab = 0;
 
 /* ---------- home ---------- */

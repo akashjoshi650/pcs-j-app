@@ -1,5 +1,5 @@
 // Service worker: caches the whole guide so it works offline.
-const CACHE = "pcsj-stations-85a5653021";
+const CACHE = "pcsj-stations-c2d2e44bd5";
 const FILES = [
   "./",
   "app.js",
